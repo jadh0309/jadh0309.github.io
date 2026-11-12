@@ -40,7 +40,13 @@ pagination:
 enableEmoji: true
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>
-ignoreFiles: [".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
+ignoreFiles:
+  - ".ipynb_checkpoints$"
+  - "\\.Rmd$"
+  - "\\.Rmarkdown$"
+  - "_cache$"
+  # Keep starter examples locally without adding them to pages or navigation.
+  - '/content/(blog|courses|projects|slides)(/|$)'
 disableAliases: true
 outputs:
   home: [HTML, RSS, headers, redirects, backlinks]

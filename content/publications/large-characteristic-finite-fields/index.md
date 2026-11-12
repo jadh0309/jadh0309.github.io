@@ -55,6 +55,8 @@ tags:
 
 featured: true
 
+author_order_note: "Authors listed alphabetically."
+
 links:
   - type: pdf
     url: https://eprint.iacr.org/2026/1958.pdf
