@@ -108,6 +108,10 @@ languages:
 awards:
   - title: 3rd Place, Korea Crypto Contest
     awarder: Korea Crypto Contest
+    date: "2026-10-22"
+    icon: hero/trophy
+  - title: 3rd Place, Korea Crypto Contest
+    awarder: Korea Crypto Contest
     date: "2025-10-01"
     icon: hero/trophy
   - title: Outstanding Teaching Assistant Award

@@ -203,6 +203,11 @@ sections:
       text: |-
         <div class="not-prose grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <article class="rounded-lg border border-amber-200 bg-amber-50 p-5 dark:border-amber-700 dark:bg-gray-900">
+            <p class="text-sm font-medium text-amber-700 dark:text-amber-300">Oct. 2026</p>
+            <h3 class="mt-2 font-semibold text-gray-900 dark:text-white">3rd Place</h3>
+            <p class="mt-2 text-sm text-gray-700 dark:text-gray-300">Korea Crypto Contest</p>
+          </article>
+          <article class="rounded-lg border border-amber-200 bg-amber-50 p-5 dark:border-amber-700 dark:bg-gray-900">
             <p class="text-sm font-medium text-amber-700 dark:text-amber-300">Oct. 2025</p>
             <h3 class="mt-2 font-semibold text-gray-900 dark:text-white">3rd Place</h3>
             <p class="mt-2 text-sm text-gray-700 dark:text-gray-300">Korea Crypto Contest</p>
